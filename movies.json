@@ -1,0 +1,28 @@
+{
+  "movies": [
+    {
+      "id": "2",
+      "title": "Pulp Fiction",
+      "genre": "Crime",
+      "year": 1994
+    },
+    {
+      "id": "a939",
+      "title": "Jojo Rabbit",
+      "genre": "War/Comedy",
+      "year": 2019
+    },
+    {
+      "id": "5d0d",
+      "title": "Her",
+      "genre": "Sci-Fi / Romantic comedy",
+      "year": 2013
+    },
+    {
+      "id": "8582",
+      "title": "La La Land",
+      "genre": "Musical/Romance",
+      "year": 2016
+    }
+  ]
+}
